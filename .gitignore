@@ -1,0 +1,29 @@
+# Fichiers de compilation .NET
+[Bb]in/
+[Oo]bj/
+
+# Configuration locale MSBuild
+Directory.Build.props
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Visual Studio Code
+.vscode/
+
+# Fichiers temporaires et logs
+*.tmp
+*.log
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# DLL compilée du mod
+Assemblies/*.dll
+
+# Fichiers de débogage .NET
+*.pdb

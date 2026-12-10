@@ -1,0 +1,5 @@
+<Project>
+  <PropertyGroup>
+    <RimWorldManagedPath>C:\Path\To\RimWorld\RimWorldWin64_Data\Managed</RimWorldManagedPath>
+  </PropertyGroup>
+</Project>

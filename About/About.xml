@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <name>Colony Management Toolkit</name>
+    <author>ninjalub</author>
+    <packageId>ninjalub.colonymanagementtoolkit</packageId>
+    <description>
+        A toolkit to improve colony management.
+    </description>
+    <supportedVersions>
+        <li>1.6</li>
+    </supportedVersions>
+</ModMetaData>

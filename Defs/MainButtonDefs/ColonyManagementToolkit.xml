@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <MainButtonDef>
+        <defName>ColonyOverview</defName>
+        <label>Vue colonie</label>
+        <description>Afficher les informations de la colonie.</description>
+        <tabWindowClass>ColonyManagementToolkit.ColonyOverviewWindow</tabWindowClass>
+        <order>99</order>
+    </MainButtonDef>
+
+</Defs>

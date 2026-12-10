@@ -20,26 +20,29 @@ namespace ColonyManagementToolkit
 
 			Text.Font = GameFont.Small;
 
-			Widgets.Label( new Rect(40f, 40f, 300f, 40f), "Nombre de colons      : " + statistiquesColonie.NombreColons);
-			Widgets.Label( new Rect(40f, 60f, 300f, 40f), "Nombre de prisonniers : " + statistiquesColonie.NombrePrisonniers);
+			Widgets.Label( new Rect(40f, 35f, 300f, 40f), "Nombre de colons      : " + statistiquesColonie.NombreColons);
+			Widgets.Label( new Rect(40f, 55f, 300f, 40f), "Nombre de prisonniers : " + statistiquesColonie.NombrePrisonniers);
 
 			Text.Font = GameFont.Medium;
-			Widgets.Label( new Rect(0f, 100f, 300f, 40f), "Bilan energetique de la colonie");
+			Widgets.Label( new Rect(0f, 90f, 300f, 40f), "Bilan energetique de la colonie");
 
 			Text.Font = GameFont.Small;
 
 			Color couleurPrecedente = GUI.color; //couleur de base
 
 			GUI.color = Color.green;
-			Widgets.Label(new Rect(0f, 125f, 300f, 40f), "Production   : " + statistiquesEnergie.ProductionTotale + "W"); // affichage de la prod d'energie en vert
+			Widgets.Label(new Rect(0f, 125f, 300f, 40f), "Production   : " + statistiquesEnergie.ProductionTotale.ToString("F1") + "W"); // affichage de la prod d'energie en vert
 
 			GUI.color = Color.red;
-			Widgets.Label(new Rect(0f, 140f, 300f, 40f), "Consommation : " + statistiquesEnergie.ConsommationTotale + "W"); // affichage de la conso d'energie en rouge
+			Widgets.Label(new Rect(0f, 145f, 300f, 40f), "Consommation : " + statistiquesEnergie.ConsommationTotale + "W"); // affichage de la conso d'energie en rouge
 			
 			GUI.color = statistiquesEnergie.Bilan >= 0f ? Color.green : Color.red; // affiche le bilan en vert si >= 0, en rouge sinon
-			Widgets.Label(new Rect(0f, 155f, 300f, 40f), "Bilan        : " + statistiquesEnergie.Bilan + "W");
-
+			Widgets.Label(new Rect(0f, 165f, 300f, 40f), "Bilan        : " + statistiquesEnergie.Bilan.ToString("F2") + "W");
 			GUI.color = couleurPrecedente; //fin des modifs de couleur
+
+			Widgets.Label(new Rect(0f, 185f, 300f, 40f), "Stockage     : " + statistiquesEnergie.EnergieStockee.ToString("F2") + " / " + statistiquesEnergie.CapaciteTotale + "Wd");
+			Widgets.Label(new Rect(0f, 205f, 300f, 40f), "Charge       : " + statistiquesEnergie.PourcentageCharge.ToString("F1") + " %");
+			Widgets.Label(new Rect(0f, 225f, 300f, 40f), "Autonomie    : " + statistiquesEnergie.AutonomieHeures.ToString("F1") + " heures");
 
 		}
 	}
